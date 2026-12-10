@@ -315,14 +315,6 @@ Junior Developer | IT Support | System Administration
 
 This project was developed as part of my practical JavaScript learning journey.
 
-### GitHub
-
-<<<<<<< HEAD
-[View my GitHub profile](https://github.com/YOUR-USERNAME)
-=======
-[View my GitHub profile](https://github.com/MaticKerec)
->>>>>>> c7777de (Added README for the salary calculation application)
-
 ---
 
 **Thank you for checking out this project!**
